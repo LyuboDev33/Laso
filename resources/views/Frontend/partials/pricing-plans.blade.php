@@ -147,7 +147,7 @@
                                 @csrf
 
                                 <button type="submit" class="btn subscription-button">
-                                    Закупи план €65 / месец
+                                    Закупи план €75 / месец
                                 </button>
 
                             </form>
@@ -269,7 +269,7 @@
                                 @csrf
 
                                 <button type="submit" class="btn subscription-button">
-                                    Закупи план €129 / месец
+                                    Закупи план €159 / месец
                                 </button>
 
                             </form>
@@ -379,7 +379,7 @@
                                 @csrf
 
                                 <button type="submit" class="btn subscription-button">
-                                    Закупи план €229 / месец
+                                    Закупи план €279 / месец
                                 </button>
 
                             </form>
@@ -518,7 +518,7 @@
                                 @csrf
 
                                 <button type="submit" class="btn subscription-button">
-                                    Закупи план €699 / година
+                                    Закупи план €799 / година
                                 </button>
 
                             </form>
@@ -657,7 +657,7 @@
                                 @csrf
 
                                 <button type="submit" class="btn subscription-button">
-                                    Закупи план €1,399 / година
+                                    Закупи план €1,699 / година
                                 </button>
 
                             </form>
@@ -787,7 +787,7 @@
                                 @csrf
 
                                 <button type="submit" class="btn subscription-button">
-                                    Закупи план €2,399 / година
+                                    Закупи план €2,999 / година
                                 </button>
 
                             </form>
