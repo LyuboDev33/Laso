@@ -22,7 +22,7 @@ class StripeService
      * @var array<string, string>
      */
     private static array $paymentPlans = [
-        'basic_montly' => 'price_1U1rN30XJPJxSgBOzr2SkEE6',
+        'basic_montly' => 'price_1UEwXi0XJPJxSgBOinmE9Xx2',
         'basic_yearly' => 'price_1UFtU50XJPJxSgBO7UXFKk16',
 
         'growth_monthly' => 'price_1U1rCm0XJPJxSgBO5rUd41mn',

@@ -140,7 +140,7 @@
                         @else
                             <form
                                 action="{{ route('subscription.create', [
-                                    'priceId' => 'price_1U1rN30XJPJxSgBOzr2SkEE6',
+                                    'priceId' => 'price_1UEwXi0XJPJxSgBOinmE9Xx2',
                                     'plan' => 'basic_montly',
                                 ]) }}"
                                 method="POST">
