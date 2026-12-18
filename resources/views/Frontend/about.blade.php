@@ -71,7 +71,7 @@
         </div>
     </section>
 
-    <section class="gap" style="background-image: url(/assets/img/background-1.png);">
+    <section class="about-model" style="background-image: url(/assets/img/background-1.png);">
         <div class="container">
             <div class="row">
                 <div class="col-lg-8">
@@ -211,6 +211,64 @@
         </div>
     </section> --}}
 
+    <div class="gap">
+
+        <div class="container">
+
+            <div class="trusted-by">
+
+                <h5>
+                    Довериха ни се <span>бизнеси от различни сфери</span>
+                </h5>
+
+                <div id="aboutPage" class="splide logodata" aria-label="Нашите клиенти">
+
+                    <div class="splide__track">
+
+                        <ul class="splide__list">
+
+                            <li class="splide__slide">
+                                <div class="partner">
+                                    <img src="/assets/img/about/altegra.jpeg" alt="Altegra">
+                                </div>
+                            </li>
+
+                            <li class="splide__slide">
+                                <div class="partner">
+                                    <img src="/assets/img/about/dmd.jpeg" alt="DMD">
+                                </div>
+                            </li>
+
+                            <li class="splide__slide">
+                                <div class="partner">
+                                    <img src="/assets/img/about/motoreta-kids.jpeg" alt="Motoreta Kids">
+                                </div>
+                            </li>
+
+                            <li class="splide__slide">
+                                <div class="partner">
+                                    <img src="/assets/img/about/shift.jpeg" alt="Shift">
+                                </div>
+                            </li>
+
+                            <li class="splide__slide">
+                                <div class="partner">
+                                    <img src="/assets/img/about/te.jpeg" alt="TE">
+                                </div>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
 
     <section class=" mt-5 accordion-section about-us-2">
         <div class="container">
@@ -231,7 +289,7 @@
                         <div class="accordion-item active">
                             <a href="javascript:void(0)" class="heading">
                                 <div class="icon"></div>
-                                <div class="title">ПЪРВИ ПО РОДА СИ</div>
+                                <div>ПЪРВИ ПО РОДА СИ</div>
                             </a>
 
                             <div class="content" style="display: block;">
@@ -242,7 +300,7 @@
                         <div class="accordion-item">
                             <a href="javascript:void(0)" class="heading">
                                 <div class="icon"></div>
-                                <div class="title">
+                                <div>
                                     LASO въвежда абонаментния модел за lead generation реклама в България.
                                 </div>
                             </a>
@@ -267,9 +325,145 @@
         </div>
     </section>
 
+    <section class="gap">
 
-    <section class="ads-campaing-section"
-        style="background-image: url(/assets/img/background-1.png); padding-top: 100px;
+        <div class="container">
+
+            <div class="heading">
+
+                <img src="/assets/img/heading-img.png" alt="heading-img">
+
+                <h6>ПОВЕЧЕ СТОЙНОСТ. ЕДНА ФИКСИРАНА ЦЕНА</h6>
+
+                <h2>Един абонамент. Всичко необходимо за вашата реклама.</h2>
+
+            </div>
+
+            <div id="laso-services-slider" class="splide" aria-label="Какво включва абонаментът">
+
+                <div class="splide__track">
+
+                    <ul class="splide__list">
+
+                        <!-- Рекламни материали -->
+                        <li class="splide__slide">
+
+                            <div class="services">
+
+                                <i>
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="1.5">
+                                        <rect x="3" y="3" width="18" height="18" rx="3" />
+                                        <path d="M10 8l6 4-6 4z" />
+                                    </svg>
+                                </i>
+
+                                <a>Рекламни материали</a>
+
+                                <p>
+                                    Създаваме видео реклами, а при по-високите
+                                    абонаментни планове и статични рекламни визии,
+                                    съобразени с вашия бизнес.
+                                </p>
+
+                            </div>
+
+                        </li>
+
+
+                        <!-- Рекламен бюджет -->
+                        <li class="splide__slide">
+
+                            <div class="services">
+
+                                <i>
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="1.5">
+                                        <rect x="2" y="5" width="20" height="14" rx="3" />
+                                        <path d="M2 9h20M6 15h4M13 15h4" />
+                                    </svg>
+                                </i>
+
+                                <a>Включен рекламен бюджет</a>
+
+                                <p>
+                                    Рекламният бюджет във Facebook и Instagram
+                                    е част от цената на вашия абонамент.
+                                    Не е необходимо да плащате допълнително за него.
+                                </p>
+
+                            </div>
+
+                        </li>
+
+
+                        <!-- Стратегия и управление -->
+                        <li class="splide__slide">
+
+                            <div class="services">
+
+                                <i>
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="1.5">
+                                        <circle cx="12" cy="12" r="10" />
+                                        <circle cx="12" cy="12" r="6" />
+                                        <circle cx="12" cy="12" r="2" />
+                                    </svg>
+                                </i>
+
+                                <a>Стратегия и управление</a>
+
+                                <p>
+                                    Разработваме рекламна стратегия за вашия
+                                    бизнес, управляваме и оптимизираме рекламите
+                                    с фокус върху привличането на потенциални клиенти.
+                                </p>
+
+                            </div>
+
+                        </li>
+
+
+                        <!-- Потенциални клиенти -->
+                        <li class="splide__slide">
+
+                            <div class="services">
+
+                                <i>
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="1.5">
+                                        <circle cx="9" cy="7" r="3" />
+                                        <path d="M2 21v-4a7 7 0 0 1 14 0v4z" />
+                                        <path d="M17 4a3 3 0 0 1 0 6M18 14a5 5 0 0 1 4 5v2" />
+                                    </svg>
+                                </i>
+
+                                <a>Потенциални клиенти</a>
+
+                                <p>
+                                    Получавате запитвания от хора, проявили
+                                    интерес към вашите услуги, директно
+                                    във вашия LASO профил.
+                                </p>
+
+                            </div>
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="ads-campaing-section" style="
+
+        padding-top: 100px;
     padding-bottom: 100px;">
         <div class="container">
             <div class="row align-items-center">
@@ -312,8 +506,83 @@
 
 
 
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeLasoAboutPartnersSlider();
+            initializeLasoAboutServicesSlider();
+        });
 
+        function initializeLasoAboutPartnersSlider() {
 
+            const slider = document.getElementById('aboutPage');
+
+            if (!slider || typeof Splide === 'undefined') {
+                return;
+            }
+
+            new Splide(slider, {
+                type: 'loop',
+                perPage: 5,
+                perMove: 1,
+                gap: '20px',
+                arrows: false,
+                pagination: false,
+                autoplay: true,
+                interval: 3000,
+                pauseOnHover: true,
+                pauseOnFocus: true,
+                speed: 800,
+
+                breakpoints: {
+                    1200: {
+                        perPage: 4
+                    },
+                    991: {
+                        perPage: 3
+                    },
+                    576: {
+                        perPage: 2
+                    }
+                }
+
+            }).mount();
+        }
+
+        function initializeLasoAboutServicesSlider() {
+
+            const slider = document.getElementById('laso-services-slider');
+
+            if (!slider || typeof Splide === 'undefined') {
+                return;
+            }
+
+            new Splide(slider, {
+                type: 'loop',
+                perPage: 3,
+                perMove: 1,
+                gap: '20px',
+                pagination: true,
+                arrows: true,
+                autoplay: true,
+                interval: 4000,
+                pauseOnHover: true,
+                pauseOnFocus: true,
+
+                breakpoints: {
+                    1199: {
+                        perPage: 3
+                    },
+                    991: {
+                        perPage: 2
+                    },
+                    575: {
+                        perPage: 1
+                    }
+                }
+
+            }).mount();
+        }
+    </script>
 
 
 </x-frontend>

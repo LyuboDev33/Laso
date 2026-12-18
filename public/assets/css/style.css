@@ -430,6 +430,10 @@ figure {
     width: auto;
 }
 
+.about-model {
+    padding-top: 70px;
+}
+
 .partner.item img {
     margin: auto;
     border: 1px #bebebe dashed;
@@ -1063,6 +1067,7 @@ img.quote-5 {
         left: 125%;
     }
 }
+
 
 /* 12. together */
 .together h2 {
@@ -3875,7 +3880,7 @@ form.leave textarea::placeholder {
 
 @media (min-width: 992px) {
     .about-us-1 {
-        margin-bottom: 130px;
+        margin-bottom: 260px;
     }
 
     .client-reviews {
@@ -8231,4 +8236,13 @@ textarea.ad-form-control {
         /* border-radius: 8px; */
         box-shadow: 1px 1px 4px black;
     }
+}
+
+
+.partner img {
+    max-height: 100px;
+    object-fit: cover;
+    border: 1px #bebebe dashed;
+    padding: 20px 30px;
+    border-radius: 84px;
 }

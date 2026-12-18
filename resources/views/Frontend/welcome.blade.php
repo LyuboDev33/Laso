@@ -241,7 +241,7 @@
 
                         <div class="video position-relative">
 
-                            <a data-fancybox="" href="https://www.youtube.com/watch?v=xKxrkht7CpY">
+                            <a data-fancybox="" href="https://player.vimeo.com/video/1254936314?h=543645e492">
                                 <i>
 
                                     <svg width="11" height="17" viewBox="0 0 11 17" fill="none"
@@ -252,7 +252,7 @@
                                 </i>
                             </a>
 
-                            <img src="/assets/img/welcome/video.jpg" alt="Видео представяне на LASO">
+                            <img src="/assets/img/welcome/thumbnail.jpg" alt="Видео представяне на LASO">
 
                         </div>
 
@@ -505,7 +505,7 @@
             </div>
             <div class="row">
                 <div class="video two position-relative">
-                    <a data-fancybox="" href="https://www.youtube.com/watch?v=xKxrkht7CpY">
+                    <a data-fancybox="" href="https://player.vimeo.com/video/1254936743?h=19947604e4">
                         <i>
                             <svg width="11" height="17" viewBox="0 0 11 17" fill="none"
                                 xmlns="http://www.w3.org/2000/svg">
@@ -513,11 +513,14 @@
                             </svg>
                         </i>
                     </a>
-                    <img src="/assets/img/welcome/video-1.jpg" alt="img">
+                    <img src="/assets/img/welcome/thumbnail-2.jpeg" alt="img">
                 </div>
             </div>
         </div>
     </section>
+
+
+    
     {{-- WHAT YOU GET --}}
     <section class="gap blog-section" style="background-image: url(/assets/img/background-1.png);">
 
@@ -759,7 +762,8 @@
                                 <div class="icon"></div>
 
                                 <div class="title">
-                                    Имам ли нужда от Meta Business Manager?
+                                    Включен ли е рекламният бюджет в цената на абонамента?
+
                                 </div>
 
                             </a>
@@ -768,8 +772,16 @@
                             <div class="content">
 
                                 <p>
-                                    Да, но ако нямаш такъв, наш представител ще ти помогне да го създадеш по време на
-                                    onboarding процеса.
+                                    Да! Рекламният бюджет във Facebook и Instagram е включен в цената на всеки абонаментен план на LASO.
+
+Не е необходимо да заплащате отделно за рекламни материали, управление на рекламата или рекламен бюджет.
+
+                                </p>
+
+                                <p>
+                                    LASO се грижи за всичко това в рамките на избрания от вас абонамент.
+
+Една фиксирана цена, без допълнителни разходи за включената в плана реклама.
                                 </p>
 
                             </div>

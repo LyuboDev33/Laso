@@ -142,13 +142,13 @@
 
 
                 <li>
-                    <a href="#">
+                    <a target="_blank" href="https://www.instagram.com/laso.ads/">
                         <i class="fa-brands fa-instagram"></i>
                     </a>
                 </li>
 
                 <li>
-                    <a href="#">
+                    <a target="_blank" href="https://www.linkedin.com/company/lasoads/home/">
                         <i class="fa-brands fa-linkedin"></i>
                     </a>
                 </li>
